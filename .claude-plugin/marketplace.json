@@ -1,0 +1,11 @@
+{
+  "name": "kiwihaul",
+  "owner": { "name": "Kiwihaul", "email": "support@kiwihaul.com" },
+  "plugins": [
+    {
+      "name": "kiwihaul",
+      "source": "./kiwihaul",
+      "description": "Marketing and commerce data for Indian brands: ads, store, payments, shipping and leads, with true ROAS after RTO."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "kiwihaul",
+  "displayName": "Kiwihaul",
+  "version": "1.0.0",
+  "description": "Ask about your Indian D2C marketing data: Google Ads, Meta Ads, GA4, Shopify, WooCommerce, Razorpay, Shiprocket and IndiaMART in one place, with true ROAS after RTO and COD.",
+  "author": {
+    "name": "Kiwihaul",
+    "email": "support@kiwihaul.com",
+    "url": "https://kiwihaul.com"
+  },
+  "homepage": "https://kiwihaul.com/docs#mcp",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "analytics",
+    "roas",
+    "india",
+    "shopify",
+    "meta-ads",
+    "google-ads",
+    "rto"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kiwihaul.com/privacy"
+}

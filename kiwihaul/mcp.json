@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "kiwihaul": {
+      "type": "streamable-http",
+      "url": "https://mcp.kiwihaul.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.kiwihaul.com/authorize",
+            "tokenUrl": "https://mcp.kiwihaul.com/token",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}
